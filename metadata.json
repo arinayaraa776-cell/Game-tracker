@@ -1,0 +1,6 @@
+{
+  "name": "Game Tracker",
+  "description": "Multi-account game progress, daily & weekly quest tracker, farming activity log, item drop inventory, sales ledger, and coin-to-IDR wealth manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
